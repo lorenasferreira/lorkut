@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profile page L.Orkut</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Work+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="topbar" aria-label="Primary">
+        <div class="topbar__left">
+          <div class="logo">l.orkut</div>
+          <ul class="menu">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./profile.html">Profile</a></li>
+            <li><a href="#">Scrapbook</a></li>
+            <li><a href="#">Friends</a></li>
+            <li><a href="#">Communities</a></li>
+          </ul>
+        </div>
+        <div class="topbar__right">
+          <form class="search" role="search">
+            <input
+              class="search__input"
+              type="search"
+              placeholder="search on l.orkut"
+            />
+          </form>
+        </div>
+      </nav>
+      <main class="layout">
+        <aside class="sidebar-left" aria-label="Profile navigation">
+          <img
+            src="./assets/img/avatar.png"
+            alt="Profile picture"
+            class="profile-picture"
+          />
+          <div class="profile-card">
+            <h1 class="profile-name">Lorena Ferreira</h1>
+            <h2 class="location">Barcelona, Spain</h2>
+
+            <br />
+            <hr class="divider" />
+            <nav class="profile-nav">
+              <ul>
+                <li>
+                  <img class="icons" src="./assets/icons/user.svg" alt="" />
+                  <span>profile</span>
+                </li>
+                <li>
+                  <img class="icons" src="./assets/icons/book.svg" alt="" />
+                  <span>scrapbook</span>
+                </li>
+                <li>
+                  <img class="icons" src="./assets/icons/camera.svg" alt="" />
+                  <span>photos</span>
+                </li>
+                <li>
+                  <img
+                    class="icons"
+                    src="./assets/icons/video-camera.svg"
+                    alt=""
+                  />
+                  <span>videos</span>
+                </li>
+                <li>
+                  <img class="icons" src="./assets/icons/sun.svg" alt="" />
+                  <span>testimonials</span>
+                </li>
+              </ul>
+            </nav>
+
+            <hr class="divider" />
+            <br />
+            <span class="apps">Apps</span>
+
+            <nav class="apps-nav">
+              <ul>
+                <li>
+                  <img class="icons" src="./assets/icons/apps.svg" alt="" />
+                  <span>BuddyPoke</span>
+                </li>
+                <li>
+                  <img class="icons" src="./assets/icons/apps.svg" alt="" />
+                  <span>Happy Harvest</span>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </aside>
+
+        <section class="central-profile">
+          <header>
+            <p class="profile-name-central">Lorena Ferreira</p>
+          </header>
+          <hr class="divider-main" />
+
+          <ul class="profile-counters">
+            <li>scraps</li>
+            <li>photos</li>
+            <li>videos</li>
+            <li>fans</li>
+            <li>trustful</li>
+            <li>cool</li>
+          </ul>
+
+          <ul class="counters-down">
+            <li>
+              <img src="./assets/icons/book.svg" alt="" /><strong> 3</strong>
+            </li>
+            <li>
+              <img src="./assets/icons/camera.svg" alt="" /><strong> 4</strong>
+            </li>
+            <li>
+              <img src="./assets/icons/video-camera.svg" alt="" /><strong>
+                2</strong
+              >
+            </li>
+            <li>
+              <img src="./assets/icons/star.svg" alt="" /><strong> 0</strong>
+            </li>
+            <li>
+              <img src="./assets/icons/star.svg" alt="" />
+              <img src="./assets/icons/star.svg" alt="" />
+              <img src="./assets/icons/star.svg" alt="" />
+            </li>
+            <li>
+              <img src="./assets/icons/cool.svg" alt="" />
+              <img src="./assets/icons/cool.svg" alt="" />
+              <img src="./assets/icons/cool.svg" alt="" />
+            </li>
+          </ul>
+
+          <hr class="divider-main" />
+
+          <p>
+            Profile visualizations: Since (...): ..., Last week: ..., Yesterday:
+            ...
+          </p>
+
+          <hr class="divider-main" />
+
+          <button>social</button>
+          <hr class="divider-main" />
+          <div class="dark-blue">
+            <p><span class="profile-titles">birthday: </span>10-07-1997</p>
+          </div>
+          <div class="light-blue">
+            <p><span class="profile-titles">age: </span>28</p>
+          </div>
+          <div class="dark-blue">
+            <p>
+              <span class="profile-titles">interests: </span>playlists that turn
+              into therapy sessions, coffee, journaling
+            </p>
+          </div>
+          <div class="light-blue">
+            <p>
+              <span class="profile-titles">who am I: </span>I grew up in the
+              colorful days of the internet — a time when it was sincere,
+              playful, and a little bit tacky. Now, I turn code into stories —
+              designing experiences that make people smile, remember, and feel.
+              I’m Lore, a Full Stack Developer from Brazil who believes
+              nostalgia and innovation can share the same screen :)
+            </p>
+          </div>
+          <div class="dark-blue">
+            <p>
+              <span class="profile-titles">hometown: </span>Rio de Janeiro,
+              Brazil
+            </p>
+          </div>
+          <div class="light-blue">
+            <p>
+              <span class="profile-titles">webpages: </span>
+              https://www.linkedin.com/in/lorenasferreira/
+              https://github.com/lorenasferreira
+            </p>
+          </div>
+        </section>
+
+        <aside class="sidebar-right">
+          <section>
+            <span class="right-bar-names">projects</span>
+            <span class="quantity-right-bar"> (3)</span>
+
+            <div class="thumbs">
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+            </div>
+          </section>
+
+          <section>
+            <div class="widget__header">
+              <span class="right-bar-names">communities</span>
+              <a href="#" class="quantity-right-bar">(13)</a>
+            </div>
+
+            <div class="thumbs">
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+            </div>
+          </section>
+        </aside>
+      </main>
+    </header>
+  </body>
+</html>
