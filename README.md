@@ -34,9 +34,6 @@ This repository preserves the **initial static phase** of the project and serves
 - **Git & GitHub**  
 - **Figma** (for UI design and prototyping)
 
-Figma design link:  
-https://www.figma.com/proto/PaGAi1jXnkBzhuf716rLD6/Project-2---Portfolio?node-id=0-1&t=TqybyHaASheEhaAO-1
-
 ---
 
 ## Technologies Used (Version 3.0 – Dynamic, not included here)
@@ -75,8 +72,15 @@ https://
 
 ## Project Evolution
 
+**Version 1.0**:
+My first personal portfolio, built in one week, fully static and created during my early studies.
+Available here:
+https://lorenasferreira.github.io/portfolio/
+
 **Version 2.0** (this repository):  
 Static front-end prototype built with HTML, CSS, and JavaScript.
+Available here:
+https://lorenasferreira.github.io/lorkut/
 
 **Version 3.0** (live):  
 Dynamic full version with backend, modularization, and a real server environment.  
