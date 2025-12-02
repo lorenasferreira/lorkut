@@ -6,7 +6,7 @@ This **Version 2.0** contains only the **static implementation** built with HTML
 The fully functional **Version 3.0**, which includes PHP, MySQL, dynamic features, partials, and a real backend environment, is deployed separately.
 
 **Live Version 3.0 (full dynamic version):**  
-
+https://lorenaferreira.infinityfree.me
 
 ---
 
@@ -48,7 +48,7 @@ The fully updated version of the project includes:
 - **Live deployment on InfinityFree with HTTPS**
 
 Live version:  
-https://
+[https://](https://lorenaferreira.infinityfree.me)
 
 ---
 
@@ -85,4 +85,4 @@ https://lorenasferreira.github.io/lorkut/
 **Version 3.0** (live):  
 Dynamic full version with backend, modularization, and a real server environment.  
 Available here:  
-https:/
+[https:/](https://lorenaferreira.infinityfree.me)
