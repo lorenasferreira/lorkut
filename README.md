@@ -57,7 +57,7 @@ Live version:
 **Version 1.0**:
 My first personal portfolio, built in one week, fully static and created during my early studies.
 Available here:
-https://lorenasferreira.github.io/portfolio/
+[https://lorenasferreira.github.io/portfolio/]
 
 **Version 2.0** (this repository):  
 Static front-end prototype built with HTML, CSS, and JavaScript.
