@@ -14,11 +14,13 @@
   </head>
   <body>
     <header>
-      <nav class="topbar" aria-label="Primary">
+      <nav class="topbar">
         <div class="topbar__left">
-          <div class="logo">l.orkut</div>
+          <a class="logo-brand" href="./home.html">
+            <div class="logo">l.orkut</div>
+          </a>
           <ul class="menu">
-            <li><a href="./index.html">Home</a></li>
+            <li><a href="#">Home</a></li>
             <li><a href="./profile.html">Profile</a></li>
             <li><a href="#">Scrapbook</a></li>
             <li><a href="#">Friends</a></li>
@@ -33,191 +35,264 @@
               placeholder="search on l.orkut"
             />
           </form>
+          <button type="submit" class="search-btn" aria-label="Buscar">
+            <svg
+              width="29"
+              height="29"
+              viewBox="0 0 39 39"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <mask
+                id="mask0_46_139"
+                style="mask-type: alpha"
+                maskUnits="userSpaceOnUse"
+                x="0"
+                y="0"
+                width="39"
+                height="39"
+              >
+                <rect width="39" height="39" fill="#ffffff" />
+              </mask>
+              <g mask="url(#mask0_46_139)">
+                <path
+                  d="M31.85 34.125L21.6125 23.8875C20.8 24.5375 19.8656 25.0521 18.8094 25.4313C17.7531 25.8104 16.6292 26 15.4375 26C12.4854 26 9.98698 24.9776 7.94219 22.9328C5.8974 20.888 4.875 18.3896 4.875 15.4375C4.875 12.4854 5.8974 9.98698 7.94219 7.94219C9.98698 5.8974 12.4854 4.875 15.4375 4.875C18.3896 4.875 20.888 5.8974 22.9328 7.94219C24.9776 9.98698 26 12.4854 26 15.4375C26 16.6292 25.8104 17.7531 25.4313 18.8094C25.0521 19.8656 24.5375 20.8 23.8875 21.6125L34.125 31.85L31.85 34.125ZM15.4375 22.75C17.4688 22.75 19.1953 22.0391 20.6172 20.6172C22.0391 19.1953 22.75 17.4688 22.75 15.4375C22.75 13.4062 22.0391 11.6797 20.6172 10.2578C19.1953 8.83594 17.4688 8.125 15.4375 8.125C13.4062 8.125 11.6797 8.83594 10.2578 10.2578C8.83594 11.6797 8.125 13.4062 8.125 15.4375C8.125 17.4688 8.83594 19.1953 10.2578 20.6172C11.6797 22.0391 13.4062 22.75 15.4375 22.75Z"
+                  fill="#d2cfcf"
+                />
+              </g>
+            </svg>
+          </button>
         </div>
       </nav>
-      <main class="layout">
-        <aside class="sidebar-left" aria-label="Profile navigation">
-          <img
-            src="./assets/img/avatar.png"
-            alt="Profile picture"
-            class="profile-picture"
-          />
-          <div class="profile-card">
-            <h1 class="profile-name">Lorena Ferreira</h1>
-            <h2 class="location">Barcelona, Spain</h2>
+    </header>
+    <main class="layout">
+      <aside class="sidebar-left" aria-label="Profile navigation">
+        <img
+          src="./assets/img/avatar.png"
+          alt="Profile picture"
+          class="profile-picture"
+        />
+        <div class="profile-card">
+          <h1 class="profile-name">Lorena Ferreira</h1>
+          <h2 class="location">Barcelona, Spain</h2>
 
-            <br />
-            <hr class="divider" />
-            <nav class="profile-nav">
-              <ul>
-                <li>
-                  <img class="icons" src="./assets/icons/user.svg" alt="" />
-                  <span>profile</span>
-                </li>
-                <li>
-                  <img class="icons" src="./assets/icons/book.svg" alt="" />
-                  <span>scrapbook</span>
-                </li>
-                <li>
-                  <img class="icons" src="./assets/icons/camera.svg" alt="" />
-                  <span>photos</span>
-                </li>
-                <li>
-                  <img
-                    class="icons"
-                    src="./assets/icons/video-camera.svg"
-                    alt=""
-                  />
-                  <span>videos</span>
-                </li>
-                <li>
-                  <img class="icons" src="./assets/icons/sun.svg" alt="" />
-                  <span>testimonials</span>
-                </li>
-              </ul>
-            </nav>
+          <br />
+          <hr class="divider" />
+          <nav class="profile-nav">
+            <ul>
+              <li>
+                <img class="icons" src="./assets/icons/user.svg" alt="" />
+                <a href="./profile.html">profile</a>
+              </li>
+              <li>
+                <img class="icons" src="./assets/icons/book.svg" alt="" />
+                <span>scrapbook</span>
+              </li>
+              <li>
+                <img class="icons" src="./assets/icons/camera.svg" alt="" />
+                <span>photos</span>
+              </li>
+              <li>
+                <img
+                  class="icons"
+                  src="./assets/icons/video-camera.svg"
+                  alt=""
+                />
+                <span>videos</span>
+              </li>
+              <li>
+                <img class="icons" src="./assets/icons/sun.svg" alt="" />
+                <span>testimonials</span>
+              </li>
+            </ul>
+          </nav>
 
-            <hr class="divider" />
-            <br />
-            <span class="apps">Apps</span>
+          <hr class="divider" />
+          <br />
+          <span class="apps">Apps</span>
 
-            <nav class="apps-nav">
-              <ul>
-                <li>
-                  <img class="icons" src="./assets/icons/apps.svg" alt="" />
-                  <span>BuddyPoke</span>
-                </li>
-                <li>
-                  <img class="icons" src="./assets/icons/apps.svg" alt="" />
-                  <span>Happy Harvest</span>
-                </li>
-              </ul>
-            </nav>
-          </div>
-        </aside>
+          <nav class="apps-nav">
+            <ul>
+              <li>
+                <img class="icons" src="./assets/icons/apps.svg" alt="" />
+                <span>BuddyPoke</span>
+              </li>
+              <li>
+                <img class="icons" src="./assets/icons/apps.svg" alt="" />
+                <span>Happy Harvest</span>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
 
-        <section class="central-profile">
-          <header>
-            <p class="profile-name-central">Lorena Ferreira</p>
-          </header>
-          <hr class="divider-main" />
-
+      <section class="central-profile">
+        <header>
+          <p class="profile-name-central">Lorena Ferreira</p>
+        </header>
+        <hr class="divider-main" />
+        <div class="container-central">
           <ul class="profile-counters">
-            <li>scraps</li>
-            <li>photos</li>
-            <li>videos</li>
-            <li>fans</li>
-            <li>trustful</li>
-            <li>cool</li>
+            <li class="stat">
+              <span class="label">scraps</span>
+              <span class="value">
+                <img src="./assets/icons/book.svg" alt="" class="icon" />
+                <strong> 3</strong>
+              </span>
+            </li>
+            <li class="stat">
+              <span class="label">photos</span>
+              <span class="value">
+                <img src="./assets/icons/camera.svg" alt="" class="icon" /><strong>
+                  4</strong
+                >
+              </span>
+            </li>
+            <li class="stat">
+              <span class="label">videos</span>
+              <span class="value">
+                <img src="./assets/icons/video-camera.svg" alt="" class="icon"/><strong>
+                  2</strong
+                >
+              </span>
+            </li>
+            <li class="stat">
+              <span class="label">fans</span>
+              <span class="value">
+                <img src="./assets/icons/star.svg" alt="" class="icon" /><strong> 0</strong>
+              </span>
+            </li>
+            <li class="stat">
+              <span class="label">trustful</span>
+              <span class="value">
+                <img src="./assets/icons/star.svg" class="icon" alt="" />
+                <img src="./assets/icons/star.svg" class="icon" alt="" />
+                <img src="./assets/icons/star.svg" class="icon" alt="" />
+              </span>
+            </li>
+            <li class="stat">
+              <span class="label">cool</span>
+              <span class="value">
+                <img src="./assets/icons/cool.svg" alt="" class="icon" />
+                <img src="./assets/icons/cool.svg" alt="" class="icon" />
+                <img src="./assets/icons/cool.svg" alt="" class="icon" />
+              </span>
+            </li>
           </ul>
+        </div>
+        <hr class="divider-main" />
 
-          <ul class="counters-down">
-            <li>
-              <img src="./assets/icons/book.svg" alt="" /><strong> 3</strong>
-            </li>
-            <li>
-              <img src="./assets/icons/camera.svg" alt="" /><strong> 4</strong>
-            </li>
-            <li>
-              <img src="./assets/icons/video-camera.svg" alt="" /><strong>
-                2</strong
-              >
-            </li>
-            <li>
-              <img src="./assets/icons/star.svg" alt="" /><strong> 0</strong>
-            </li>
-            <li>
-              <img src="./assets/icons/star.svg" alt="" />
-              <img src="./assets/icons/star.svg" alt="" />
-              <img src="./assets/icons/star.svg" alt="" />
-            </li>
-            <li>
-              <img src="./assets/icons/cool.svg" alt="" />
-              <img src="./assets/icons/cool.svg" alt="" />
-              <img src="./assets/icons/cool.svg" alt="" />
-            </li>
-          </ul>
+        <p>
+          Profile visualizations: <span id="profile-views">...</span>
+        </p>
 
-          <hr class="divider-main" />
+        <hr class="divider-main" />
 
+        <button>social</button>
+        <hr class="divider-main" />
+        <div class="dark-blue">
+          <p><span class="profile-titles">birthday: </span>10-07-1997</p>
+        </div>
+        <div class="light-blue">
+          <p><span class="profile-titles">age: </span>28</p>
+        </div>
+        <div class="dark-blue">
           <p>
-            Profile visualizations: Since (...): ..., Last week: ..., Yesterday:
-            ...
+            <span class="profile-titles">interests: </span>playlists that turn
+            into therapy sessions, coffee, journaling
           </p>
+        </div>
+        <div class="light-blue">
+          <p>
+            <span class="profile-titles">who am I: </span>I grew up in the
+            colorful days of the internet — a time when it was sincere, playful,
+            and a little bit tacky. Now, I turn code into stories — designing
+            experiences that make people smile, remember, and feel. I’m Lore, a
+            Full Stack Developer from Brazil who believes nostalgia and
+            innovation can share the same screen :)
+          </p>
+        </div>
+        <div class="dark-blue">
+          <p>
+            <span class="profile-titles">hometown: </span>Rio de Janeiro, Brazil
+          </p>
+        </div>
+        <div class="light-blue">
+          <p>
+            <span class="profile-titles">webpages: </span>
+            https://www.linkedin.com/in/lorenasferreira/
+            https://github.com/lorenasferreira
+          </p>
+        </div>
 
-          <hr class="divider-main" />
+        <section
+          class="card testimonies"
+          id="testimonies"
+          aria-labelledby="testimonies-title"
+        >
+          <header class="card__header">
+            <h3 id="testimonies-title">leave your testimonials</h3>
+            <small class="muted"><span id="tm-count">0</span> total</small>
+          </header>
+          <h4>my testimonials</h4>
+          <form id="tm-form" class="tm-form" aria-label="Write a testimonial">
+            <input
+              id="tm-author"
+              name="author"
+              placeholder="Your name"
+              required
+            />
+            <textarea
+              id="tm-message"
+              name="message"
+              placeholder="Say something nice…"
+              maxlength="280"
+              required
+            ></textarea>
+            <div class="tm-actions">
+              <small id="tm-remaining">280</small>
+              <button class="btn-primary">Post</button>
+            </div>
+          </form>
 
-          <button>social</button>
-          <hr class="divider-main" />
-          <div class="dark-blue">
-            <p><span class="profile-titles">birthday: </span>10-07-1997</p>
-          </div>
-          <div class="light-blue">
-            <p><span class="profile-titles">age: </span>28</p>
-          </div>
-          <div class="dark-blue">
-            <p>
-              <span class="profile-titles">interests: </span>playlists that turn
-              into therapy sessions, coffee, journaling
-            </p>
-          </div>
-          <div class="light-blue">
-            <p>
-              <span class="profile-titles">who am I: </span>I grew up in the
-              colorful days of the internet — a time when it was sincere,
-              playful, and a little bit tacky. Now, I turn code into stories —
-              designing experiences that make people smile, remember, and feel.
-              I’m Lore, a Full Stack Developer from Brazil who believes
-              nostalgia and innovation can share the same screen :)
-            </p>
-          </div>
-          <div class="dark-blue">
-            <p>
-              <span class="profile-titles">hometown: </span>Rio de Janeiro,
-              Brazil
-            </p>
-          </div>
-          <div class="light-blue">
-            <p>
-              <span class="profile-titles">webpages: </span>
-              https://www.linkedin.com/in/lorenasferreira/
-              https://github.com/lorenasferreira
-            </p>
+          <button id="tm-more" class="btn-primary" hidden>Load more</button>
+        </section>
+      </section>
+
+      <aside class="sidebar-right">
+        <section>
+          <span class="right-bar-names">projects</span>
+          <span class="quantity-right-bar"> (3)</span>
+
+          <div class="thumbs">
+            <div class="thumb"></div>
+            <div class="thumb"></div>
+            <div class="thumb"></div>
+            <div class="thumb"></div>
+            <div class="thumb"></div>
+            <div class="thumb"></div>
           </div>
         </section>
 
-        <aside class="sidebar-right">
-          <section>
-            <span class="right-bar-names">projects</span>
-            <span class="quantity-right-bar"> (3)</span>
+        <section>
+          <div class="widget__header">
+            <span class="right-bar-names">communities</span>
+            <a href="#" class="quantity-right-bar">(13)</a>
+          </div>
 
-            <div class="thumbs">
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-            </div>
-          </section>
+          <div class="thumbs">
+            <div class="thumb"></div>
+            <div class="thumb"></div>
+            <div class="thumb"></div>
+            <div class="thumb"></div>
+            <div class="thumb"></div>
+            <div class="thumb"></div>
+          </div>
+        </section>
+      </aside>
+    </main>
+    <script src="./visits.js"></script>
 
-          <section>
-            <div class="widget__header">
-              <span class="right-bar-names">communities</span>
-              <a href="#" class="quantity-right-bar">(13)</a>
-            </div>
-
-            <div class="thumbs">
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-              <div class="thumb"></div>
-            </div>
-          </section>
-        </aside>
-      </main>
-    </header>
+    <script type="module" src="./lorkut.js" defer></script>
   </body>
 </html>
