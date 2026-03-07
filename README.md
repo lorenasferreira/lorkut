@@ -1,4 +1,4 @@
-# Portfolio Project – Lorkut (Version 1.0 – Front-End Only)
+# Lorkut – Frontend Static Version (v2.0)
 
 This repository presents the front-end version of my personal portfolio project, inspired by the nostalgic Orkut style. It showcases my evolution as a developer and reflects my visual identity, design decisions, and technical growth throughout my learning journey.
 
@@ -49,24 +49,6 @@ The fully updated version of the project includes:
 
 Live version:  
 [https://](https://lorenaferreira.infinityfree.me)
-
----
-
-## How to View This Version (1.0)
-
-1. Clone or download this repository to your computer.  
-2. Open the project in Visual Studio Code (or another code editor).  
-3. Install the **Live Server** extension if you want to preview it locally.  
-4. Right-click the file `index.html` → select **"Open with Live Server"**.  
-5. Alternatively, open `index.html` directly in your browser.
-
----
-
-## Notes
-
-- This repository contains **only the front-end implementation**.  
-- Backend features (PHP, database, counters, dynamic pages) are available **only in Version 2.0**.  
-- No sensitive data or credentials are stored in this repository.  
 
 ---
 
