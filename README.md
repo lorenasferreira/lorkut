@@ -48,7 +48,7 @@ The fully updated version of the project includes:
 - **Live deployment on InfinityFree with HTTPS**
 
 Live version:  
-[https://](https://lorenaferreira.infinityfree.me)
+[https://(https://lorenaferreira.infinityfree.me)]
 
 ---
 
@@ -62,9 +62,9 @@ https://lorenasferreira.github.io/portfolio/
 **Version 2.0** (this repository):  
 Static front-end prototype built with HTML, CSS, and JavaScript.
 Available here:
-https://lorenasferreira.github.io/lorkut/
+[https://lorenasferreira.github.io/lorkut/](https://lorenasferreira.github.io/lorkut-frontend-static/)
 
 **Version 3.0** (live):  
 Dynamic full version with backend, modularization, and a real server environment.  
 Available here:  
-[https:/](https://lorenaferreira.infinityfree.me)
+[https:/(https://lorenaferreira.infinityfree.me)]
