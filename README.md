@@ -48,7 +48,7 @@ This version represents the transition between beginner portfolio and structured
 ---
 
 # 🖼 Screenshots
-
+```
 ![Profile Section](/assets/screenshots/profile-section.png)
 ![Projects Section](/assets/screenshots/projects-section.png)
 ```
